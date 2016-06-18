@@ -5,6 +5,7 @@ Welcome to the selenium_demo wiki!
 
 **TODO:**
 - [ ] Safari driver
+- [ ] IE (ie11) and Edge driver
 - [ ] [maven plugin to invoke gradle](https://github.com/LendingClub/gradle-maven-plugin) and automating task of chrome driver download
 - [ ] add growl notification 
 - [ ] add checkstyle xml rules w.r.t. https://google.github.io/styleguide/javaguide.html and info (how to use that in intelliJ CE IDE)
