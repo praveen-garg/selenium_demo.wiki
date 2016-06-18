@@ -36,7 +36,7 @@ set system property with following syntax.
 > System.setproperty(key, value);
 
 > Key = "webdriver.chrome.driver"
-> Value = "chromedriver.<extension>", Absolute path of chromedriver
+> Value = "chromedriver.{extension}", Absolute path of chromedriver
 
 **Note:** We will be seeing how to automate this task using gradle (we will bridge maven-gradle).
 
